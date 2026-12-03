@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#242424" />
+    <meta
+      name="description"
+      content="WM Automation — PLC programming, commissioning and technical support for industrial automation projects."
+      data-i18n-content="metaDescription"
+    />
+    <title>WM Automation — PLC Programming &amp; Commissioning</title>
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Anton+SC&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="WM Automation — home" data-i18n-aria="homeLabel">
+        <img src="images/wm-logo-site.png" alt="" />
+        <span>Waldemar Mowinski Automation</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation" data-i18n-aria="navLabel">
+        <a href="#about">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.4-3.5 3.1-5.8 7-5.8s6.6 2.3 7 5.8"/></svg>
+          <span data-i18n="navAbout">About</span>
+        </a>
+        <a href="#projects">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>
+          <span data-i18n="navProjects">Projects</span>
+        </a>
+        <a href="#contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="m4.5 7 7.5 6 7.5-6"/></svg>
+          <span data-i18n="navContact">Contact</span>
+        </a>
+      </nav>
+      <div
+        class="languages"
+        id="language-switch"
+        role="radiogroup"
+        aria-label="Choose language"
+        data-i18n-aria="languageLabel"
+        data-language="en"
+      >
+        <button type="button" class="language-option" role="radio" aria-label="English" data-i18n-aria="languageEnglish" aria-checked="true" tabindex="0" data-language-option="en">
+          <img src="images/eng.png" alt="" />
+        </button>
+        <button type="button" class="language-option" role="radio" aria-label="German" data-i18n-aria="languageGerman" aria-checked="false" tabindex="-1" data-language-option="de">
+          <img src="images/de.png" alt="" />
+        </button>
+        <button type="button" class="language-option" role="radio" aria-label="Polish" data-i18n-aria="languagePolish" aria-checked="false" tabindex="-1" data-language-option="pl">
+          <img src="images/pl.png" alt="" />
+        </button>
+      </div>
+      <div class="topbar-signal" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero circuit-ready" aria-labelledby="hero-title">
+  <div class="hero-brand">
+    <div class="hero-logo-wrap">
+      <img src="images/logo.png" alt="WM Automation" />
+      <svg
+        class="hero-logo-animation"
+        viewBox="0 0 2000 2000"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <path
+          class="logo-frame-pulse"
+          pathLength="1000"
+          d="M 274 980 H 1788 A 40 40 0 0 1 1828 1020 V 1137 A 40 40 0 0 1 1788 1177 H 274 A 40 40 0 0 1 234 1137 V 1020 A 40 40 0 0 1 274 980 Z"
+        />
+        <g class="logo-pins">
+          <g class="logo-pin left">
+            <line x1="196" y1="1020" x2="228" y2="1020" />
+            <circle cx="196" cy="1020" r="8" />
+          </g>
+          <g class="logo-pin right">
+            <line x1="1828" y1="1020" x2="1860" y2="1020" />
+            <circle cx="1860" cy="1020" r="8" />
+          </g>
+          <g class="logo-pin left">
+            <line x1="196" y1="1080" x2="228" y2="1080" />
+            <circle cx="196" cy="1080" r="8" />
+          </g>
+          <g class="logo-pin right">
+            <line x1="1828" y1="1080" x2="1860" y2="1080" />
+            <circle cx="1860" cy="1080" r="8" />
+          </g>
+          <g class="logo-pin left">
+            <line x1="196" y1="1140" x2="228" y2="1140" />
+            <circle cx="196" cy="1140" r="8" />
+          </g>
+          <g class="logo-pin right">
+            <line x1="1828" y1="1140" x2="1860" y2="1140" />
+            <circle cx="1860" cy="1140" r="8" />
+          </g>
+        </g>
+        <g class="logo-dots">
+          <circle cx="1717" cy="1000" r="12" />
+          <circle cx="1752" cy="1000" r="12" />
+          <circle cx="1787" cy="1000" r="12" />
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <h1 class="hero-title" id="hero-title">
+    <span data-i18n="heroLine1">Modern automation</span>
+    <span data-i18n="heroLine2">Reliable control</span>
+  </h1>
+
+  <div class="hero-copy">
+    <p class="eyebrow" data-i18n="eyebrow">
+      Industrial automation · PLC programming
+    </p>
+
+    <p class="descript" data-i18n="intro">
+      Waldemar Mowiński Automation brings over 15 years of experience in
+      industrial automation, gained in factories around the world. PLC
+      programming, commissioning and technical support tailored to each
+      client’s needs.
+    </p>
+
+    <div class="actions">
+      <a class="button" href="#projects" data-i18n="ctaProjects">Projects</a>
+      <a class="button" href="#contact" data-i18n="ctaContact">Contact</a>
+    </div>
+  </div>
+
+  <div class="hero-art" aria-hidden="true">
+    <img src="images/robot-look.png" alt="" />
+  </div>
+
+</section>
+
+      <section class="about circuit-ready" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <h2 id="about-title" data-i18n="aboutTitle">About</h2>
+        </div>
+        <div class="about-grid">
+          <article class="about-card education-card">
+            <div class="education-copy">
+              <h3 data-i18n="educationTitle">Education</h3>
+              <div class="education-details">
+                <p><strong data-i18n="educationYearLabel">Graduation year:</strong> <span data-i18n="educationYear">2011</span></p>
+                <p><strong data-i18n="educationFacultyLabel">Faculty:</strong> <span data-i18n="educationFaculty">Electrical</span></p>
+                <p><strong data-i18n="educationFieldLabel">Degree program:</strong> <span data-i18n="educationField">Electronics and Telecommunications</span></p>
+                <p><strong data-i18n="educationSpecialtyLabel">Specialization:</strong> <span data-i18n="educationSpecialty">Computer Control Systems</span></p>
+                <p><strong data-i18n="educationTitleLabel">Qualification:</strong> <span data-i18n="educationTitleValue">Engineer in Electronics and Telecommunications</span></p>
+              </div>
+            </div>
+            <figure class="education-logo">
+              <img src="images/uczelnia-blue.png" alt="Logo Politechniki Śląskiej" data-i18n-alt="universityLogoAlt" />
+              <figcaption data-i18n="educationUniversity">Silesian University of Technology</figcaption>
+            </figure>
+          </article>
+
+          <article class="about-card languages-card">
+            <h3 data-i18n="languagesTitle">Languages</h3>
+            <table class="language-table">
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="languageColumn">Language</th>
+                  <th scope="col" data-i18n="proficiencyColumn">Proficiency</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><span class="language-name"><img src="images/pl.png" alt="" aria-hidden="true"><span data-i18n="polishLanguage">Polish</span></span></th>
+                  <td data-i18n="native">Native</td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="language-name"><img src="images/eng.png" alt="" aria-hidden="true"><span data-i18n="englishLanguage">English</span></span></th>
+                  <td data-i18n="veryGood">Very good</td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="language-name"><img src="images/de.png" alt="" aria-hidden="true"><span data-i18n="germanLanguage">German</span></span></th>
+                  <td data-i18n="good">Good</td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+
+          <article class="about-card competencies-card">
+            <h3 data-i18n="competenciesTitle">Key competencies</h3>
+            <div class="competencies-carousel">
+              <button class="competencies-arrow" type="button" data-direction="left" data-i18n-aria="competenciesPrevious" aria-label="Scroll competencies left">‹</button>
+              <div class="competencies-track" tabindex="0" role="region" data-i18n-aria="competenciesRegion" aria-label="Key competencies">
+                <span class="competency-chip" data-i18n="skillStep7">Siemens STEP 7</span>
+                <span class="competency-chip" data-i18n="skillTia">TIA Portal V13/V14/V17/V19/V20</span>
+                <span class="competency-chip" data-i18n="skillWincc">WinCC</span>
+                <span class="competency-chip" data-i18n="skillZenon">Zenon</span>
+                <span class="competency-chip" data-i18n="skillBmw">BMW L6/L7/TKB/TMO/GSC/TFO</span>
+                <span class="competency-chip" data-i18n="skillRobots">PLC-side integration of ABB, KUKA and FANUC</span>
+                <span class="competency-chip" data-i18n="skillCommissioning">Commissioning</span>
+                <span class="competency-chip" data-i18n="skillTroubleshooting">Fault analysis</span>
+                <span class="competency-chip" data-i18n="skillProjectManagement">Project management</span>
+                <span class="competency-chip" data-i18n="skillBodyShop">Body-in-white</span>
+                <span class="competency-chip" data-i18n="skillAssembly">Assembly</span>
+                <span class="competency-chip" data-i18n="skillBonding">Bonding</span>
+                <span class="competency-chip" data-i18n="skillWelding">Welding</span>
+                <span class="competency-chip" data-i18n="skillLaser">Laser technology</span>
+                <span class="competency-chip" data-i18n="skillEnergy">Energy monitoring</span>
+              </div>
+              <button class="competencies-arrow" type="button" data-direction="right" data-i18n-aria="competenciesNext" aria-label="Scroll competencies right">›</button>
+            </div>
+          </article>
+
+          <div class="about-followup">
+            <article class="about-card certificates-card">
+              <h3 data-i18n="certificatesTitle">Certificates</h3>
+              <div class="certificate-links">
+                <a class="certificate-link" href="images/certificates/TKB-preview.png" aria-haspopup="dialog">BMW TKB v8.0</a>
+                <a class="certificate-link" href="images/certificates/GSC-preview.png" aria-haspopup="dialog">BMW GSC</a>
+              </div>
+            </article>
+            <aside class="about-project-cta" aria-labelledby="about-project-title">
+              <p class="about-project-eyebrow" data-i18n="aboutMoreEyebrow">Professional experience</p>
+              <h3 id="about-project-title" data-i18n="aboutMoreTitle">Skills in practice</h3>
+              <p data-i18n="aboutMoreCopy">Discover projects where I programmed and commissioned production lines.</p>
+              <a class="about-project-link" href="#projects">
+                <span data-i18n="aboutMoreCta">View projects</span>
+                <svg class="about-project-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M12 4v15m-6-6 6 6 6-6" />
+                </svg>
+              </a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects circuit-ready" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title" data-i18n="projectsTitle">Projects</h2>
+          <div id="project-filters" class="project-filters" aria-label="Filter projects by company" data-i18n-aria="projectFiltersAria"></div>
+        </div>
+        <div id="project-grid" class="project-grid" aria-label="Selected projects" data-i18n-aria="projectGridAria"></div>
+      </section>
+
+      <section class="contact circuit-ready" id="contact" aria-labelledby="contact-title">
+        <div>
+          <h2
+            class="contact-heading"
+            id="contact-title"
+            data-i18n="contactTitle"
+          >
+            Contact
+          </h2>
+          <p class="contact-intro" data-i18n="contactIntro">
+            Have a project in mind or need support with an automation system?
+            Get in touch directly.
+          </p>
+        </div>
+        <div class="contact-card">
+          <h3 data-i18n="contactCardTitle">Let’s talk</h3>
+          <div class="contact-row">
+            <span data-i18n="emailLabel">Email</span>
+            <a href="mailto:waldemar.mowinski@wmautomation.eu">waldemar.mowinski@wmautomation.eu</a>
+          </div>
+          <div class="contact-row">
+            <span data-i18n="phoneLabel">Phone</span>
+            <a href="tel:+4915114429538">+49 151 144 29538</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© <span id="year"></span> Waldemar Mowinski Automation</span
+      ><span data-i18n="footerRole"
+        >PLC Programmer · Commissioning · Technical support</span
+      >
+    </footer>
+
+    <dialog class="certificate-dialog" id="certificate-dialog" aria-labelledby="certificate-dialog-title">
+      <div class="certificate-dialog-panel">
+        <div class="certificate-dialog-header">
+          <h2 id="certificate-dialog-title" data-i18n="certificatePreview">Certificate preview</h2>
+          <button class="certificate-dialog-close" type="button" data-i18n-aria="closeCertificate" aria-label="Close certificate preview">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M6 6 18 18M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+        <img id="certificate-image" alt="" />
+      </div>
+    </dialog>
+
+    <dialog class="project-dialog" id="project-dialog" aria-labelledby="project-dialog-title">
+      <div class="project-dialog-panel">
+        <button class="certificate-dialog-close project-dialog-close" type="button" data-i18n-aria="closeProjectDetails" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M6 6 18 18M18 6 6 18" />
+          </svg>
+        </button>
+        <div class="project-dialog-heading">
+          <div class="project-dialog-logo" id="project-dialog-logo" aria-hidden="true"></div>
+          <div>
+            <p class="project-dialog-period" id="project-dialog-period"></p>
+            <h2 id="project-dialog-title"></h2>
+          </div>
+        </div>
+        <p class="project-dialog-description" id="project-dialog-description"></p>
+        <div class="project-dialog-technologies">
+          <strong id="project-dialog-technologies-label"></strong>
+          <span id="project-dialog-technologies-value"></span>
+        </div>
+      </div>
+    </dialog>
+
+    <script>
+      const translations = {
+        en: {
+          pageTitle: "WM Automation — PLC Programming & Commissioning",
+          metaDescription: "WM Automation — PLC programming, commissioning and technical support for industrial automation projects.",
+          homeLabel: "WM Automation — home",
+          languageEnglish: "English",
+          languageGerman: "German",
+          languagePolish: "Polish",
+          robotAlt: "Industrial robot arm",
+          universityLogoAlt: "Silesian University of Technology logo",
+          projectFiltersAria: "Filter projects by company",
+          projectGridAria: "Selected projects",
+          closeProjectDetails: "Close project details",
+          projectTechnologiesLabel: "Technologies/Standards: ",
+          projectFilterAll: "All",
+          projectsShowAll: "Show all projects",
+          projectShowBrand: "Show {brand} projects",
+          projectsLoadError: "Projects could not be loaded.",
+          navLabel: "Main navigation",
+          languageLabel: "Choose language",
+          navProjects: "Projects",
+          navContact: "Contact",
+          navAbout: "About",
+          aboutTitle: "About",
+          educationTitle: "Education",
+          educationYearLabel: "Graduation year:",
+          educationYear: "2011",
+          educationFieldLabel: "Degree program:",
+          educationField: "Electronics and Telecommunications",
+          educationTitleLabel: "Qualification:",
+          educationTitleValue: "Engineer in Electronics and Telecommunications",
+          educationSpecialtyLabel: "Specialization:",
+          educationSpecialty: "Computer Control Systems",
+          educationFacultyLabel: "Faculty:",
+          educationFaculty: "Electrical",
+          educationUniversity: "Silesian University of Technology",
+          competenciesTitle: "Key competencies",
+          competenciesRegion: "Key competencies",
+          competenciesPrevious: "Scroll competencies left",
+          competenciesNext: "Scroll competencies right",
+          skillStep7: "Siemens STEP 7",
+          skillTia: "TIA Portal V13/V14/V17/V19/V20",
+          skillWincc: "WinCC",
+          skillZenon: "Zenon",
+          skillBmw: "BMW L6/L7/TKB/TMO/GSC/TFO",
+          skillRobots: "PLC-side integration of ABB, KUKA and FANUC",
+          skillCommissioning: "Commissioning",
+          skillTroubleshooting: "Fault analysis",
+          skillProjectManagement: "Project management",
+          skillBodyShop: "Body-in-white",
+          skillAssembly: "Assembly",
+          skillBonding: "Bonding",
+          skillWelding: "Welding",
+          skillLaser: "Laser technology",
+          skillEnergy: "Energy monitoring",
+          certificatesTitle: "Certificates",
+          certificatePreview: "Certificate preview",
+          closeCertificate: "Close certificate preview",
+          aboutMoreEyebrow: "Professional experience",
+          aboutMoreTitle: "Skills in practice",
+          aboutMoreCopy: "Discover projects where I programmed and commissioned production lines.",
+          aboutMoreCta: "View projects",
+          languagesTitle: "Languages",
+          languageColumn: "Language",
+          proficiencyColumn: "Proficiency",
+          native: "Native",
+          polishLanguage: "Polish",
+          englishLanguage: "English",
+          germanLanguage: "German",
+          veryGood: "Very good",
+          good: "Good",
+          eyebrow: "Industrial automation · PLC programming",
+          heroLine1: "Modern automation",
+          heroLine2: "Reliable control",
+          intro:
+            "Waldemar Mowiński Automation brings over 15 years of experience in industrial automation, gained in factories around the world. PLC programming, commissioning and technical support tailored to each client’s needs.",
+          ctaProjects: "View projects",
+          ctaContact: "Get in touch",
+          projectsTitle: "Projects",
+          projectsIntro:
+            "Selected vehicle platforms and automation projects. More details will be added here as the portfolio takes shape.",
+          contactTitle: "Contact",
+          contactIntro:
+            "Have a project in mind or need support with an automation system? Get in touch directly.",
+          contactCardTitle: "Let’s talk",
+          emailLabel: "Email",
+          phoneLabel: "Phone",
+          locationLabel: "Location",
+          footerRole: "PLC Programmer · Commissioning · Technical support",
+        },
+        de: {
+          pageTitle: "WM Automation — SPS-Programmierung & Inbetriebnahme",
+          metaDescription: "WM Automation — SPS-Programmierung, Inbetriebnahme und technischer Support für industrielle Automatisierungsprojekte.",
+          homeLabel: "WM Automation — Startseite",
+          languageEnglish: "Englisch",
+          languageGerman: "Deutsch",
+          languagePolish: "Polnisch",
+          robotAlt: "Industrieroboterarm",
+          universityLogoAlt: "Logo der Schlesischen Technischen Universität",
+          projectFiltersAria: "Projekte nach Unternehmen filtern",
+          projectGridAria: "Ausgewählte Projekte",
+          closeProjectDetails: "Projektdetails schließen",
+          projectTechnologiesLabel: "Technologien/Standards: ",
+          projectFilterAll: "Alle",
+          projectsShowAll: "Alle Projekte anzeigen",
+          projectShowBrand: "Projekte von {brand} anzeigen",
+          projectsLoadError: "Projekte konnten nicht geladen werden.",
+          navLabel: "Hauptnavigation",
+          languageLabel: "Sprache auswählen",
+          navProjects: "Projekte",
+          navContact: "Kontakt",
+          navAbout: "Über mich",
+          aboutTitle: "Über mich",
+          educationTitle: "Ausbildung",
+          educationYearLabel: "Studienabschluss:",
+          educationYear: "2011",
+          educationFieldLabel: "Studiengang:",
+          educationField: "Elektronik und Telekommunikation",
+          educationTitleLabel: "Abschluss:",
+          educationTitleValue: "Ingenieur für Elektronik und Telekommunikation",
+          educationSpecialtyLabel: "Spezialisierung:",
+          educationSpecialty: "Computersysteme der Steuerungstechnik",
+          educationFacultyLabel: "Fakultät:",
+          educationFaculty: "Elektrotechnik",
+          educationUniversity: "Schlesische Technische Universität",
+          competenciesTitle: "Kernkompetenzen",
+          competenciesRegion: "Kernkompetenzen",
+          competenciesPrevious: "Kompetenzen nach links scrollen",
+          competenciesNext: "Kompetenzen nach rechts scrollen",
+          skillStep7: "Siemens STEP 7",
+          skillTia: "TIA Portal V13/V14/V17/V19/V20",
+          skillWincc: "WinCC",
+          skillZenon: "Zenon",
+          skillBmw: "BMW L6/L7/TKB/TMO/GSC/TFO",
+          skillRobots: "SPS-seitige Integration von ABB, KUKA und FANUC",
+          skillCommissioning: "Inbetriebnahme",
+          skillTroubleshooting: "Fehleranalyse",
+          skillProjectManagement: "Projektleitung",
+          skillBodyShop: "Karosseriebau",
+          skillAssembly: "Montage",
+          skillBonding: "Kleben",
+          skillWelding: "Schweißen",
+          skillLaser: "Lasertechnik",
+          skillEnergy: "Energiemonitoring",
+          certificatesTitle: "Zertifikate",
+          certificatePreview: "Zertifikat-Vorschau",
+          closeCertificate: "Zertifikat-Vorschau schließen",
+          aboutMoreEyebrow: "Berufserfahrung",
+          aboutMoreTitle: "Kompetenz in der Praxis",
+          aboutMoreCopy: "Entdecken Sie Projekte, bei denen ich Produktionslinien programmiert und in Betrieb genommen habe.",
+          aboutMoreCta: "Projekte ansehen",
+          languagesTitle: "Sprachen",
+          languageColumn: "Sprache",
+          proficiencyColumn: "Kenntnisse",
+          native: "Muttersprache",
+          polishLanguage: "Polnisch",
+          englishLanguage: "Englisch",
+          germanLanguage: "Deutsch",
+          veryGood: "Sehr gut",
+          good: "Gut",
+          eyebrow: "Industrielle Automatisierung · SPS-Programmierung",
+          heroLine1: "Moderne Automatisierung",
+          heroLine2: "Zuverlässige Steuerung",
+          intro:
+            "Waldemar Mowiński Automation verfügt über mehr als 10 Jahre Erfahrung in der industriellen Automatisierung, gesammelt in Fabriken auf der ganzen Welt. SPS-Programmierung, Inbetriebnahme und technischer Support, abgestimmt auf die Bedürfnisse jedes Kunden.",
+          ctaProjects: "Projekte ansehen",
+          ctaContact: "Kontakt aufnehmen",
+          projectsTitle: "Projekte",
+          projectsIntro:
+            "Ausgewählte Fahrzeugplattformen und Automatisierungsprojekte. Weitere Details ergänzen wir, wenn das Portfolio wächst.",
+          contactTitle: "Kontakt",
+          contactIntro:
+            "Sie planen ein Projekt oder benötigen Unterstützung bei einer Automatisierungsanlage? Schreiben Sie uns direkt.",
+          contactCardTitle: "Sprechen wir darüber",
+          emailLabel: "E-Mail",
+          phoneLabel: "Telefon",
+          locationLabel: "Standort",
+          footerRole:
+            "SPS-Programmierung · Inbetriebnahme · Technischer Support",
+        },
+        pl: {
+          pageTitle: "WM Automation — Programowanie PLC i uruchomienia",
+          metaDescription: "WM Automation — programowanie PLC, uruchomienia i wsparcie techniczne w projektach automatyki przemysłowej.",
+          homeLabel: "WM Automation — strona główna",
+          languageEnglish: "Angielski",
+          languageGerman: "Niemiecki",
+          languagePolish: "Polski",
+          robotAlt: "Ramię robota przemysłowego",
+          universityLogoAlt: "Logo Politechniki Śląskiej",
+          projectFiltersAria: "Filtruj projekty według firmy",
+          projectGridAria: "Wybrane projekty",
+          closeProjectDetails: "Zamknij szczegóły projektu",
+          projectTechnologiesLabel: "Technologie/standardy: ",
+          projectFilterAll: "Wszystkie",
+          projectsShowAll: "Pokaż wszystkie projekty",
+          projectShowBrand: "Pokaż projekty firmy {brand}",
+          projectsLoadError: "Nie udało się wczytać projektów.",
+          navLabel: "Nawigacja główna",
+          languageLabel: "Wybierz język",
+          navProjects: "Projekty",
+          navContact: "Kontakt",
+          navAbout: "O mnie",
+          aboutTitle: "O mnie",
+          educationTitle: "Wykształcenie",
+          educationYearLabel: "Ukończenie studiów:",
+          educationYear: "2011",
+          educationFieldLabel: "Kierunek:",
+          educationField: "Elektronika i telekomunikacja",
+          educationTitleLabel: "Tytuł:",
+          educationTitleValue: "Inżynier elektroniki i telekomunikacji",
+          educationSpecialtyLabel: "Specjalność:",
+          educationSpecialty: "Komputerowe systemy sterowania",
+          educationFacultyLabel: "Wydział:",
+          educationFaculty: "Elektryczny",
+          educationUniversity: "Politechnika Śląska",
+          competenciesTitle: "Kluczowe kompetencje",
+          competenciesRegion: "Kluczowe kompetencje",
+          competenciesPrevious: "Przewiń kompetencje w lewo",
+          competenciesNext: "Przewiń kompetencje w prawo",
+          skillStep7: "Siemens STEP 7",
+          skillTia: "TIA Portal V13/V14/V17/V19/V20",
+          skillWincc: "WinCC",
+          skillZenon: "Zenon",
+          skillBmw: "BMW L6/L7/TKB/TMO/GSC/TFO",
+          skillRobots: "Integracja sterowników PLC z ABB, KUKA i FANUC",
+          skillCommissioning: "Uruchomienia",
+          skillTroubleshooting: "Analiza błędów",
+          skillProjectManagement: "Prowadzenie projektów",
+          skillBodyShop: "Budowa nadwozi",
+          skillAssembly: "Montaż",
+          skillBonding: "Klejenie",
+          skillWelding: "Spawanie",
+          skillLaser: "Technika laserowa",
+          skillEnergy: "Monitoring energii",
+          certificatesTitle: "Certyfikaty",
+          certificatePreview: "Podgląd certyfikatu",
+          closeCertificate: "Zamknij podgląd certyfikatu",
+          aboutMoreEyebrow: "Doświadczenie zawodowe",
+          aboutMoreTitle: "Umiejętności w praktyce",
+          aboutMoreCopy: "Poznaj projekty, przy których programowałem i uruchamiałem linie produkcyjne.",
+          aboutMoreCta: "Zobacz projekty",
+          languagesTitle: "Języki",
+          languageColumn: "Język",
+          proficiencyColumn: "Znajomość",
+          native: "Ojczysty",
+          polishLanguage: "Polski",
+          englishLanguage: "Angielski",
+          germanLanguage: "Niemiecki",
+          veryGood: "Bardzo dobra",
+          good: "Dobra",
+          eyebrow: "Automatyka przemysłowa · Programowanie PLC",
+          heroLine1: "Nowoczesna automatyka",
+          heroLine2: "Niezawodne sterowanie",
+          intro:
+            "Waldemar Mowiński Automation ma ponad 15 lat doświadczenia w automatyce przemysłowej, zdobytego w zakładach na całym świecie. Programowanie PLC, uruchomienia i wsparcie techniczne dopasowane do potrzeb klienta.",
+          ctaProjects: "Zobacz projekty",
+          ctaContact: "Skontaktuj się",
+          projectsTitle: "Projekty",
+          projectsIntro:
+            "Wybrane platformy samochodowe i projekty automatyki. Szczegóły będziemy dodawać wraz z rozbudową portfolio.",
+          contactTitle: "Kontakt",
+          contactIntro:
+            "Masz projekt lub potrzebujesz wsparcia przy systemie automatyki? Napisz lub zadzwoń bezpośrednio.",
+          contactCardTitle: "Porozmawiajmy",
+          emailLabel: "E-mail",
+          phoneLabel: "Telefon",
+          locationLabel: "Lokalizacja",
+          footerRole: "Programowanie PLC · Uruchomienia · Wsparcie techniczne",
+        },
+      };
+
+      window.getProjectUiText = (key) =>
+        translations[document.documentElement.lang]?.[key] ?? translations.en[key] ?? key;
+
+      function setLanguage(language) {
+        const selected = translations[language] ? language : "en";
+        document.documentElement.lang = selected;
+        document.title = translations[selected].pageTitle;
+        document.querySelectorAll("[data-i18n-content]").forEach((element) => {
+          element.setAttribute("content", translations[selected][element.dataset.i18nContent]);
+        });
+        document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
+          element.alt = translations[selected][element.dataset.i18nAlt];
+        });
+        document.querySelectorAll("[data-i18n]").forEach((element) => {
+          element.textContent = translations[selected][element.dataset.i18n];
+        });
+        document.querySelectorAll("[data-i18n-aria]").forEach((element) => {
+          element.setAttribute(
+            "aria-label",
+            translations[selected][element.dataset.i18nAria],
+          );
+        });
+        window.refreshProjects?.();
+        window.fitHeroEyebrow?.();
+        window.fitHeroTitle?.();
+        const languageSwitch = document.getElementById("language-switch");
+        languageSwitch.dataset.language = selected;
+        languageSwitch.querySelectorAll("[data-language-option]").forEach((option) => {
+          const isSelected = option.dataset.languageOption === selected;
+          option.setAttribute("aria-checked", String(isSelected));
+          option.tabIndex = isSelected ? 0 : -1;
+        });
+        try {
+          localStorage.setItem("wm-automation-language", selected);
+        } catch (error) {}
+      }
+
+      const languageSwitch = document.getElementById("language-switch");
+      const languageOptions = [...languageSwitch.querySelectorAll("[data-language-option]")];
+      languageOptions.forEach((option) => {
+        option.addEventListener("click", () => {
+          setLanguage(option.dataset.languageOption);
+        });
+      });
+      languageSwitch.addEventListener("keydown", (event) => {
+        const currentIndex = languageOptions.findIndex(
+          (option) => option.getAttribute("aria-checked") === "true",
+        );
+        let nextIndex = currentIndex;
+        if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+          nextIndex = (currentIndex + 1) % languageOptions.length;
+        } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+          nextIndex = (currentIndex - 1 + languageOptions.length) % languageOptions.length;
+        } else if (event.key === "Home") {
+          nextIndex = 0;
+        } else if (event.key === "End") {
+          nextIndex = languageOptions.length - 1;
+        } else {
+          return;
+        }
+        event.preventDefault();
+        languageOptions[nextIndex].focus();
+        setLanguage(languageOptions[nextIndex].dataset.languageOption);
+      });
+      const circuitSections = document.querySelectorAll(".hero, .about, .projects, .contact");
+      circuitSections.forEach((section) => section.classList.add("circuit-ready"));
+      let previousScrollY = window.scrollY;
+      let scrollDirection = "down";
+      window.addEventListener("scroll", () => {
+        const currentScrollY = window.scrollY;
+        if (currentScrollY !== previousScrollY) {
+          scrollDirection = currentScrollY > previousScrollY ? "down" : "up";
+          previousScrollY = currentScrollY;
+        }
+      }, { passive: true });
+      if ("IntersectionObserver" in window) {
+        const circuitObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.target.matches(".projects") && entry.isIntersecting) {
+                entry.target.classList.remove("circuit-from-top", "circuit-from-bottom");
+                entry.target.classList.add(
+                  scrollDirection === "down" ? "circuit-from-top" : "circuit-from-bottom",
+                );
+              }
+              entry.target.classList.toggle("circuit-visible", entry.isIntersecting);
+            });
+          },
+          { threshold: 0.08 },
+        );
+        circuitSections.forEach((section) => circuitObserver.observe(section));
+      } else {
+        circuitSections.forEach((section) => section.classList.add("circuit-visible"));
+      }
+      const competencyTrack = document.querySelector(".competencies-track");
+      const competencyChip = competencyTrack.querySelector(".competency-chip");
+      const competencyGap = Number.parseFloat(getComputedStyle(competencyTrack).gap) || 0;
+      const competencyStep = competencyChip.getBoundingClientRect().width + competencyGap;
+      document.querySelectorAll(".competencies-arrow").forEach((arrow) => {
+        arrow.addEventListener("click", () => {
+          competencyTrack.scrollBy({
+            left: (arrow.dataset.direction === "right" ? 1 : -1) * competencyStep,
+            behavior: "smooth",
+          });
+        });
+      });
+      const certificateDialog = document.getElementById("certificate-dialog");
+      const certificateImage = document.getElementById("certificate-image");
+      const certificateTitle = document.getElementById("certificate-dialog-title");
+      const certificateClose = certificateDialog.querySelector(".certificate-dialog-close");
+      let certificateTrigger = null;
+      document.querySelectorAll(".certificate-link").forEach((link) => {
+        link.addEventListener("click", (event) => {
+          event.preventDefault();
+          certificateTrigger = link;
+          certificateImage.src = link.href;
+          certificateImage.alt = link.textContent.trim();
+          certificateTitle.textContent = link.textContent.trim();
+          certificateDialog.showModal();
+          certificateClose.focus();
+        });
+      });
+      certificateClose.addEventListener("click", () => certificateDialog.close());
+      certificateDialog.addEventListener("click", (event) => {
+        if (event.target === certificateDialog) certificateDialog.close();
+      });
+      certificateDialog.addEventListener("close", () => {
+        certificateImage.removeAttribute("src");
+        certificateImage.alt = "";
+        certificateTitle.textContent = translations[document.documentElement.lang].certificatePreview;
+        certificateTrigger?.focus();
+      });
+      document.getElementById("year").textContent = new Date().getFullYear();
+      let savedLanguage = "en";
+      try {
+        savedLanguage = localStorage.getItem("wm-automation-language") || "en";
+      } catch (error) {}
+      setLanguage(savedLanguage);
+    </script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

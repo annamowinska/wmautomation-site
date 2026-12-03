@@ -1,0 +1,497 @@
+[
+  {
+    "period": "2024",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW · Landshut · Germany",
+      "de": "BMW · Landshut · Deutschland",
+      "pl": "BMW · Landshut · Niemcy"
+    },
+    "description": {
+      "en": "Prepared the Penthouse and RBOX lines for Gen6 battery control modules.",
+      "de": "Vorbereitung der Linien Penthouse und RBOX für Steuerungsmodule der Gen6-Batterien.",
+      "pl": "Przygotowanie linii Penthouse i RBOX pod moduły sterujące akumulatorów Gen6."
+    },
+    "technologies": {
+      "en": "BMW GSC",
+      "de": "BMW GSC",
+      "pl": "BMW GSC"
+    }
+  },
+  {
+    "period": "2024",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW · Debrecen · Hungary",
+      "de": "BMW · Debrecen · Ungarn",
+      "pl": "BMW · Debrecen · Węgry"
+    },
+    "description": {
+      "en": "PLC project manager for the underbody in the body shop.",
+      "de": "PLC Project Manager für die Bodengruppe im Karosseriebau.",
+      "pl": "Kierownik projektu PLC dla zespołu podłogi w dziale budowy nadwozi."
+    },
+    "technologies": {
+      "en": "BMW TKB v8.3",
+      "de": "BMW TKB v8.3",
+      "pl": "BMW TKB v8.3"
+    }
+  },
+  {
+    "period": "2024",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW · Landshut · Germany",
+      "de": "BMW · Landshut · Deutschland",
+      "pl": "BMW · Landshut · Niemcy"
+    },
+    "description": {
+      "en": "Modified special-purpose machines.",
+      "de": "Modifikationen an Sondermaschinen.",
+      "pl": "Modyfikacje maszyn specjalnych."
+    },
+    "technologies": {
+      "en": "BMW TMO v1, STEP 7",
+      "de": "BMW TMO v1, STEP 7",
+      "pl": "BMW TMO v1, STEP 7"
+    }
+  },
+  {
+    "period": "2024",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW · Leipzig · Germany",
+      "de": "BMW · Leipzig · Deutschland",
+      "pl": "BMW · Leipzig · Niemcy"
+    },
+    "description": {
+      "en": "Integrated a new vehicle type into a body-in-white line.",
+      "de": "Integration eines neuen Typs in einer Karosserielinie.",
+      "pl": "Integracja nowego typu pojazdu na linii budowy nadwozi."
+    },
+    "technologies": {
+      "en": "BMW standards, PLC",
+      "de": "BMW-Standards, SPS",
+      "pl": "Standardy BMW, PLC"
+    }
+  },
+  {
+    "period": "2023",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW Foundry · Landshut · Germany",
+      "de": "BMW Foundry · Landshut · Deutschland",
+      "pl": "BMW Foundry · Landshut · Niemcy"
+    },
+    "description": {
+      "en": "Modified a 3D-printing line for engine components.",
+      "de": "Modifikation einer 3D-Drucklinie für Motorenkomponenten.",
+      "pl": "Modyfikacja linii druku 3D do produkcji komponentów silników."
+    },
+    "technologies": {
+      "en": "BMW TFO (Foundry)",
+      "de": "BMW TFO (Foundry)",
+      "pl": "BMW TFO (odlewnia)"
+    }
+  },
+  {
+    "period": "2023",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW · Wackersdorf · Germany",
+      "de": "BMW · Wackersdorf · Deutschland",
+      "pl": "BMW · Wackersdorf · Niemcy"
+    },
+    "description": {
+      "en": "Commissioned an instrument-panel assembly line.",
+      "de": "Inbetriebnahme einer Instrumententafel-Montagelinie.",
+      "pl": "Uruchomienie linii montażowej desek rozdzielczych."
+    },
+    "technologies": {
+      "en": "TIA Portal V14, BMW TMO v3",
+      "de": "TIA Portal V14, BMW TMO v3",
+      "pl": "TIA Portal V14, BMW TMO v3"
+    }
+  },
+  {
+    "period": "2023",
+    "brand": "BMW",
+    "brands": "BMW",
+    "name": {
+      "en": "BMW · Leipzig · Germany",
+      "de": "BMW · Leipzig · Deutschland",
+      "pl": "BMW · Leipzig · Niemcy"
+    },
+    "description": {
+      "en": "Commissioned an ultrasonic welding line for bonnets.",
+      "de": "Inbetriebnahme einer Ultraschallschweißlinie für Motorhauben.",
+      "pl": "Uruchomienie linii zgrzewania ultradźwiękowego masek silnika."
+    },
+    "technologies": {
+      "en": "BMW TKB v8.3",
+      "de": "BMW TKB v8.3",
+      "pl": "BMW TKB v8.3"
+    }
+  },
+  {
+    "period": "2023",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW · Landshut · Germany",
+      "de": "BMW · Landshut · Deutschland",
+      "pl": "BMW · Landshut · Niemcy"
+    },
+    "description": {
+      "en": "Implemented meters for energy, electricity, temperature and flow.",
+      "de": "Implementierung von Zählern für Energie, Strom, Temperatur und Durchfluss.",
+      "pl": "Wdrożenie liczników energii, prądu, temperatury i przepływu."
+    },
+    "technologies": {
+      "en": "Measurement data acquisition, PLC",
+      "de": "Messdatenerfassung, SPS",
+      "pl": "Akwizycja danych pomiarowych, PLC"
+    }
+  },
+  {
+    "period": "2022",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW · Landshut · Germany",
+      "de": "BMW · Landshut · Deutschland",
+      "pl": "BMW · Landshut · Niemcy"
+    },
+    "description": {
+      "en": "Modified injection-moulding and special-purpose machines.",
+      "de": "Modifikationen an Spritzguss- und Sondermaschinen.",
+      "pl": "Modyfikacje maszyn wtryskowych i specjalnych."
+    },
+    "technologies": {
+      "en": "PLC programming",
+      "de": "SPS-Programmierung",
+      "pl": "Programowanie PLC"
+    }
+  },
+  {
+    "period": "2022",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW G60 · Dingolfing · Germany",
+      "de": "BMW G60 · Dingolfing · Deutschland",
+      "pl": "BMW G60 · Dingolfing · Niemcy"
+    },
+    "description": {
+      "en": "Integrated the front-end section of the body-in-white.",
+      "de": "Integration im Vorderbau der Karosserie.",
+      "pl": "Integracja przedniej części nadwozia."
+    },
+    "technologies": {
+      "en": "BMW TKB v8.0",
+      "de": "BMW TKB v8.0",
+      "pl": "BMW TKB v8.0"
+    }
+  },
+  {
+    "period": "2020–2021",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW · Dingolfing · Germany",
+      "de": "BMW · Dingolfing · Deutschland",
+      "pl": "BMW · Dingolfing · Niemcy"
+    },
+    "description": {
+      "en": "Automated transmission assembly and electric-drive manufacturing.",
+      "de": "Automatisierung in Getriebemontage und Fertigung elektrischer Antriebe.",
+      "pl": "Automatyzacja montażu przekładni i produkcji napędów elektrycznych."
+    },
+    "technologies": {
+      "en": "BMW TMO v3, modified",
+      "de": "BMW TMO v3, modifiziert",
+      "pl": "BMW TMO v3, wersja zmodyfikowana"
+    }
+  },
+  {
+    "period": "2020",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW · Leipzig · Germany",
+      "de": "BMW · Leipzig · Deutschland",
+      "pl": "BMW · Leipzig · Niemcy"
+    },
+    "description": {
+      "en": "Integrated equipment into a body-in-white line.",
+      "de": "Integration in einer Karosserielinie.",
+      "pl": "Integracja urządzeń na linii budowy nadwozi."
+    },
+    "technologies": {
+      "en": "BMW L7 and TKB",
+      "de": "BMW L7 und TKB",
+      "pl": "BMW L7 i TKB"
+    }
+  },
+  {
+    "period": "2019",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW · San Luis Potosí · Mexico",
+      "de": "BMW · San Luis Potosí · Mexiko",
+      "pl": "BMW · San Luis Potosí · Meksyk"
+    },
+    "description": {
+      "en": "Troubleshot faults and optimized the process using Smart Automation Suite.",
+      "de": "Fehlerbeseitigung und Optimierung mit Smart Automation Suite.",
+      "pl": "Usuwanie usterek i optymalizacja z użyciem Smart Automation Suite."
+    },
+    "technologies": {
+      "en": "BMW TKB, SAS",
+      "de": "BMW TKB, SAS",
+      "pl": "BMW TKB, SAS"
+    }
+  },
+  {
+    "period": "2019",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW · Landshut · Germany",
+      "de": "BMW · Landshut · Deutschland",
+      "pl": "BMW · Landshut · Niemcy"
+    },
+    "description": {
+      "en": "Completed small production-automation projects.",
+      "de": "Kleinprojekte in der Produktionsautomatisierung.",
+      "pl": "Mniejsze projekty z zakresu automatyzacji produkcji."
+    },
+    "technologies": {
+      "en": "BMW TMO v3",
+      "de": "BMW TMO v3",
+      "pl": "BMW TMO v3"
+    }
+  },
+  {
+    "period": "2018",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW · Halbergmoos · Germany",
+      "de": "BMW · Halbergmoos · Deutschland",
+      "pl": "BMW · Halbergmoos · Niemcy"
+    },
+    "description": {
+      "en": "Developed software for a prototype line and universal, configurable tooling.",
+      "de": "Software für eine Prototypenlinie und universelle, konfigurierbare Werkzeuge.",
+      "pl": "Oprogramowanie dla linii prototypowej oraz uniwersalnych, konfigurowalnych narzędzi."
+    },
+    "technologies": {
+      "en": "BMW L7, Zenon",
+      "de": "BMW L7, Zenon",
+      "pl": "BMW L7, Zenon"
+    }
+  },
+  {
+    "period": "2018",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW · Wackersdorf · Germany",
+      "de": "BMW · Wackersdorf · Deutschland",
+      "pl": "BMW · Wackersdorf · Niemcy"
+    },
+    "description": {
+      "en": "Migrated from TMO v1 to TMO v3 for assembling airbags and other instrument-panel components.",
+      "de": "Migration von TMO v1 auf TMO v3 für Montage von Airbags und weiteren Komponenten an Instrumententafeln.",
+      "pl": "Migracja z TMO v1 do TMO v3 dla montażu poduszek powietrznych i innych elementów desek rozdzielczych."
+    },
+    "technologies": {
+      "en": "BMW TMO v3",
+      "de": "BMW TMO v3",
+      "pl": "BMW TMO v3"
+    }
+  },
+  {
+    "period": "2017–2018",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW F40 · Regensburg · Germany",
+      "de": "BMW F40 · Regensburg · Deutschland",
+      "pl": "BMW F40 · Regensburg · Niemcy"
+    },
+    "description": {
+      "en": "Automated the tailgate line in the body shop.",
+      "de": "Automatisierung der Heckklappenlinie im Karosseriebau.",
+      "pl": "Automatyzacja linii klap bagażnika w dziale budowy nadwozi."
+    },
+    "technologies": {
+      "en": "BMW TKB, TIA Portal V14, WinCC",
+      "de": "BMW TKB, TIA Portal V14, WinCC",
+      "pl": "BMW TKB, TIA Portal V14, WinCC"
+    }
+  },
+  {
+    "period": "2017",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW · Munich · Germany",
+      "de": "BMW · München · Deutschland",
+      "pl": "BMW · Monachium · Niemcy"
+    },
+    "description": {
+      "en": "Integrated a new vehicle type into a body-in-white line.",
+      "de": "Integration eines neuen Fahrzeugtyps in eine Karosserielinie.",
+      "pl": "Integracja nowego typu pojazdu na linii budowy nadwozi."
+    },
+    "technologies": {
+      "en": "BMW L7",
+      "de": "BMW L7",
+      "pl": "BMW L7"
+    }
+  },
+  {
+    "period": "2017",
+    "brand": "Porsche",
+    "name": {
+      "en": "Porsche · Stuttgart · Germany",
+      "de": "Porsche · Stuttgart · Deutschland",
+      "pl": "Porsche · Stuttgart · Niemcy"
+    },
+    "description": {
+      "en": "Analyzed faults on a Kistler system in boxer-engine assembly.",
+      "de": "Fehleranalyse an Kistler-Anlage in der Montage von Boxer-Motoren.",
+      "pl": "Analiza usterek instalacji Kistler na montażu silników typu boxer."
+    },
+    "technologies": {
+      "en": "Diagnostics, process analysis",
+      "de": "Diagnose, Prozessanalyse",
+      "pl": "Diagnostyka, analiza procesu"
+    }
+  },
+  {
+    "period": "2017",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW supplier · Rosslyn · South Africa",
+      "de": "BMW-Zulieferer · Rosslyn · Südafrika",
+      "pl": "Dostawca BMW · Rosslyn · Republika Południowej Afryki"
+    },
+    "description": {
+      "en": "Commissioned and programmed the PLC for a door line.",
+      "de": "Inbetriebnahme und SPS-Programmierung einer Türenlinie.",
+      "pl": "Uruchomienie i programowanie PLC linii drzwi."
+    },
+    "technologies": {
+      "en": "BMW TKB v8.0",
+      "de": "BMW TKB v8.0",
+      "pl": "BMW TKB v8.0"
+    }
+  },
+  {
+    "period": "2016",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW F39 · Regensburg · Germany",
+      "de": "BMW F39 · Regensburg · Deutschland",
+      "pl": "BMW F39 · Regensburg · Niemcy"
+    },
+    "description": {
+      "en": "Led a weekend underbody integration covering, among other parts, longitudinal members, the rear trim support and luggage-compartment floor; led the PLC team and programmed the system.",
+      "de": "Wochenendintegration in der Bodengruppe, u. a. Längsträger, Stütze Heckverkleidung und Gepäckraumboden; Leitung des SPS-Teams und eigene Programmierung.",
+      "pl": "Weekendowa integracja w zespole podłogi, obejmująca m.in. podłużnice, wspornik tylnej osłony i podłogę bagażnika; kierowanie zespołem PLC i programowanie."
+    },
+    "technologies": {
+      "en": "BMW L7, STEP 7, Zenon",
+      "de": "BMW L7, STEP 7, Zenon",
+      "pl": "BMW L7, STEP 7, Zenon"
+    }
+  },
+  {
+    "period": "2015",
+    "brand": "Volkswagen",
+    "name": {
+      "en": "Volkswagen · Poznań · Poland",
+      "de": "Volkswagen · Poznań · Polen",
+      "pl": "Volkswagen · Poznań · Polska"
+    },
+    "description": {
+      "en": "Modified a Caddy body-in-white line.",
+      "de": "Modifikation einer Caddy-Karosserielinie.",
+      "pl": "Modyfikacja linii nadwozi Caddy."
+    },
+    "technologies": {
+      "en": "PLC programming, commissioning",
+      "de": "SPS-Programmierung, Inbetriebnahme",
+      "pl": "Programowanie PLC, uruchomienia"
+    }
+  },
+  {
+    "period": "2015",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW G30 · Dingolfing · Germany",
+      "de": "BMW G30 · Dingolfing · Deutschland",
+      "pl": "BMW G30 · Dingolfing · Niemcy"
+    },
+    "description": {
+      "en": "Body-in-white: centre, inner and outer side frames; bonding and welding.",
+      "de": "Karosseriebau: Seitenrahmen Mitte, Innen und Außen; Kleben und Schweißen.",
+      "pl": "Budowa nadwozi: środkowe, wewnętrzne i zewnętrzne ramy boczne; klejenie i spawanie."
+    },
+    "technologies": {
+      "en": "TIA Portal V13/V14",
+      "de": "TIA Portal V13/V14",
+      "pl": "TIA Portal V13/V14"
+    }
+  },
+  {
+    "period": "09/2014–12/2014",
+    "brand": "BMW",
+    "name": {
+      "en": "BMW Brilliance Automotive · Shenyang · China",
+      "de": "BMW Brilliance Automotive · Shenyang · China",
+      "pl": "BMW Brilliance Automotive · Shenyang · Chiny"
+    },
+    "description": {
+      "en": "Commissioned a GEO line in the body shop, including bonding and welding processes.",
+      "de": "Inbetriebnahme einer GEO-Linie im Karosseriebau; Klebe- und Schweißprozesse.",
+      "pl": "Uruchomienie linii GEO w dziale budowy nadwozi, w tym procesów klejenia i spawania."
+    },
+    "technologies": {
+      "en": "STEP 7, Zenon",
+      "de": "STEP 7, Zenon",
+      "pl": "STEP 7, Zenon"
+    }
+  },
+  {
+    "period": "2013–2015",
+    "brand": "MINI",
+    "name": {
+      "en": "MINI · Swindon · United Kingdom",
+      "de": "MINI · Swindon · UK",
+      "pl": "MINI · Swindon · Wielka Brytania"
+    },
+    "description": {
+      "en": "Automated lines for front and rear doors, bonnets and body-in-white; bonding, remote and tactile laser processing, and spot welding.",
+      "de": "Automatisierung von Linien für Vorder- und Hintertüren, Motorhauben und Karosseriebau; Kleben, Remote- und taktiles Lasern, Punktschweißen.",
+      "pl": "Automatyzacja linii drzwi przednich i tylnych, masek silnika oraz budowy nadwozi; klejenie, zdalna i dotykowa obróbka laserowa oraz zgrzewanie punktowe."
+    },
+    "technologies": {
+      "en": "BMW L6/L7, STEP 7, Zenon, ABB robots",
+      "de": "BMW L6/L7, STEP 7, Zenon, ABB-Roboter",
+      "pl": "BMW L6/L7, STEP 7, Zenon, roboty ABB"
+    }
+  },
+  {
+    "period": "2011–2013",
+    "brand": "FIAT",
+    "name": {
+      "en": "FIAT Auto Poland · Bielsko-Biała / Tychy · Poland",
+      "de": "FIAT Auto Poland · Bielsko-Biała / Tychy · Polen",
+      "pl": "FIAT Auto Poland · Bielsko-Biała / Tychy · Polska"
+    },
+    "description": {
+      "en": "Implemented camera systems to detect EGR valves; worked on a Common Rail line and a Conti line for final assembly of engine wiring harnesses; expanded McPherson strut assembly for FIAT and Abarth.",
+      "de": "Implementierung von Kameras zur Erkennung von EGR-Ventilen; Common-Rail-Linie; Conti-Linie für Endmontage von Motorkabelsätzen; Erweiterung der McPherson-Federbeinmontage für FIAT und Abarth.",
+      "pl": "Wdrożenie kamer do wykrywania zaworów EGR; prace przy linii Common Rail i linii Conti do końcowego montażu wiązek silnikowych; rozbudowa montażu kolumn McPhersona dla FIAT i Abarth."
+    },
+    "technologies": {
+      "en": "SIMATIC STEP 7, WinCC, Siemens Simple Panels",
+      "de": "SIMATIC STEP 7, WinCC, Siemens Simple Panels",
+      "pl": "SIMATIC STEP 7, WinCC, panele Siemens Simple Panels"
+    }
+  }
+]
