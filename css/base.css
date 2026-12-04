@@ -102,4 +102,9 @@ h1 span {
   .topbar-signal {
     display: none;
   }
+
+  .scroll-reveal {
+    opacity: 1;
+    transform: none;
+  }
 }

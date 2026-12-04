@@ -85,7 +85,7 @@ function createProjectCard(project) {
   const projectName = getLocalizedProjectField(project, "name");
   const card = document.createElement("button");
   card.type = "button";
-  card.className = "project-card";
+  card.className = "project-card scroll-reveal";
   card.setAttribute("aria-expanded", "false");
   card.setAttribute("aria-label", `${project.period} — ${projectName}`);
 
@@ -224,6 +224,104 @@ window.refreshProjects = () => {
   renderProjects();
 };
 
+function setupScrollStory() {
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reducedMotion) return;
+
+  const root = document.documentElement;
+  const hero = document.querySelector(".hero");
+  const sections = [...document.querySelectorAll(".about, .projects, .contact")];
+
+  const clamp = (value, min = 0, max = 1) => Math.min(max, Math.max(min, value));
+
+  const revealTargets = [
+    ...document.querySelectorAll(
+      ".section-heading, .about-card, .project-card, .contact-card, .contact-heading, .contact-intro",
+    ),
+  ];
+
+  revealTargets.forEach((element, index) => {
+    if (!element.classList.contains("scroll-reveal")) {
+      element.classList.add("scroll-reveal");
+    }
+    if (element.classList.contains("about-card") || element.classList.contains("project-card")) {
+      element.style.setProperty("--reveal-delay", `${(index % 4) * 70}ms`);
+    }
+  });
+
+  if ("IntersectionObserver" in window) {
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          entry.target.classList.toggle("is-visible", entry.isIntersecting);
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -8% 0px" },
+    );
+    document.querySelectorAll(".scroll-reveal").forEach((element) => revealObserver.observe(element));
+
+    const projectGrid = document.getElementById("project-grid");
+    if (projectGrid) {
+      const projectObserver = new MutationObserver(() => {
+        projectGrid.querySelectorAll(".project-card").forEach((card, index) => {
+          card.classList.add("scroll-reveal");
+          card.style.setProperty("--reveal-delay", `${(index % 4) * 70}ms`);
+          revealObserver.observe(card);
+        });
+      });
+      projectObserver.observe(projectGrid, { childList: true });
+    }
+  } else {
+    document.querySelectorAll(".scroll-reveal").forEach((element) => {
+      element.classList.add("is-visible");
+    });
+  }
+
+  let framePending = false;
+  const updateScrollStory = () => {
+    framePending = false;
+
+    const scrollRange = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    const pageProgress = clamp(window.scrollY / scrollRange);
+    root.style.setProperty("--scroll-progress", String(pageProgress));
+    root.style.setProperty("--scroll-progress-percent", `${(pageProgress * 100).toFixed(2)}%`);
+
+    if (hero) {
+      const rect = hero.getBoundingClientRect();
+      const heroProgress = clamp(-rect.top / Math.max(1, rect.height * 0.82));
+      hero.style.setProperty("--hero-progress", String(heroProgress));
+      hero.style.setProperty("--section-progress", String(heroProgress));
+    }
+
+    sections.forEach((section) => {
+      const rect = section.getBoundingClientRect();
+      const sectionProgress = clamp(
+        (window.innerHeight - rect.top) / (window.innerHeight + rect.height),
+      );
+      section.style.setProperty("--section-progress", String(sectionProgress));
+
+      const heading = section.querySelector(".section-heading");
+      if (heading) {
+        const headingOffset = (0.5 - sectionProgress) * 18;
+        heading.style.transform = `translate3d(0, ${headingOffset.toFixed(1)}px, 0)`;
+      }
+    });
+  };
+
+  updateScrollStory();
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!framePending) {
+        framePending = true;
+        requestAnimationFrame(updateScrollStory);
+      }
+    },
+    { passive: true },
+  );
+  window.addEventListener("resize", updateScrollStory);
+}
+
 async function loadProjects() {
   const grid = document.getElementById("project-grid");
   if (!grid) return;
@@ -244,3 +342,4 @@ async function loadProjects() {
 loadProjects();
 fitHeroEyebrow();
 fitHeroTitle();
+setupScrollStory();
