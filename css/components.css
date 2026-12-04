@@ -1008,6 +1008,24 @@ footer {
 }
 
 @media (max-width: 760px) {
+  .project-card:nth-child(odd) {
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  .project-card:nth-child(even) {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .project-card:nth-child(odd) .project-card-logo {
+    border-right-color: rgba(0, 0, 0, 0.2);
+  }
+
+  .project-card:nth-child(even) .project-card-logo {
+    border-right-color: rgba(255, 255, 255, 0.2);
+  }
+  
   .project-card:hover,
   .project-card:focus-visible,
   .project-card[aria-expanded="true"] {
