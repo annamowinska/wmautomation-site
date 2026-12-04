@@ -70,9 +70,9 @@
       "pl": "Integracja nowego typu pojazdu na linii budowy nadwozi."
     },
     "technologies": {
-      "en": "BMW standards, PLC",
-      "de": "BMW-Standards, SPS",
-      "pl": "Standardy BMW, PLC"
+      "en": "TKB standard, PLC",
+      "de": "TKB Standard, SPS",
+      "pl": "Standard TKB, PLC"
     }
   },
   {
