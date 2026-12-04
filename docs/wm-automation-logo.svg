@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">WM Automation</title>
+  <desc id="desc">Logo firmy programującej sterowniki PLC. Monogram WM połączony z motywem sygnałów wejścia i wyjścia.</desc>
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#21C7B7"/>
+      <stop offset="1" stop-color="#08A99E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Compact controller mark: signal terminals feed the WM monogram. -->
+  <g fill="none" stroke="#14283D" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M65 106h33v46h34"/>
+    <path d="M65 210h40"/>
+    <path d="M65 314h33v-46h34"/>
+    <path d="M396 106h-30v46h-27"/>
+    <path d="M396 314h-30v-46h-27"/>
+  </g>
+  <g fill="url(#teal)">
+    <circle cx="62" cy="106" r="11"/><circle cx="62" cy="210" r="11"/><circle cx="62" cy="314" r="11"/>
+    <circle cx="399" cy="106" r="11"/><circle cx="399" cy="314" r="11"/>
+  </g>
+
+  <!-- Geometric monogram -->
+  <path d="M128 285V135h42l49 86 49-86h42v150h-43v-78l-48 78-48-78v78z" fill="#14283D"/>
+  <path d="M291 135h45l32 91 31-91h43l-57 150h-36z" fill="url(#teal)"/>
+
+  <!-- Wordmark -->
+  <text x="485" y="211" fill="#14283D" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="700" letter-spacing="2">WM</text>
+  <rect x="485" y="235" width="422" height="5" rx="2.5" fill="#DCE6EA"/>
+  <text x="485" y="302" fill="#08A99E" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="8">AUTOMATION</text>
+  <text x="487" y="348" fill="#647789" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" letter-spacing="3.1">PLC PROGRAMMING</text>
+</svg>
